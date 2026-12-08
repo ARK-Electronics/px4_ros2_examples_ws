@@ -135,7 +135,7 @@ For more open-source drone-related material, follow us on LinkedIn and Twitter:
 
 [LinkedIn](https://www.linkedin.com/company/ark-electronics-llc/)
 
-[X](https://x.com/ark_electr0nics)
+[X](https://x.com/ARKElectronics)
 
 If you're interested in US-manufactured drone hardware, please visit our webpage:
 
